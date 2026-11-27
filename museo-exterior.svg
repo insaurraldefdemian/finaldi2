@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración del exterior del museo</title>
+  <desc id="desc">Fachada del museo frente al parque, en tonos rosados, verdes y neutros.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8ecee"/>
+      <stop offset="100%" stop-color="#f2ddd7"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d9dfbf"/>
+      <stop offset="100%" stop-color="#bfc89c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#sky)"/>
+  <ellipse cx="190" cy="120" rx="86" ry="35" fill="#ffffff" opacity="0.55"/>
+  <ellipse cx="630" cy="95" rx="110" ry="42" fill="#ffffff" opacity="0.45"/>
+  <rect y="455" width="900" height="245" fill="url(#lawn)"/>
+  <path d="M0 470 C140 430, 240 515, 360 470 S630 418, 900 470 L900 700 L0 700 Z" fill="#c8d0a8" opacity="0.9"/>
+  <g fill="none" stroke="#a1ab7a" stroke-width="5" opacity="0.6">
+    <path d="M82 545 C135 525, 166 512, 215 518"/>
+    <path d="M640 545 C705 518, 752 512, 815 526"/>
+  </g>
+  <g transform="translate(120 168)">
+    <ellipse cx="325" cy="290" rx="255" ry="42" fill="#b7c18f" opacity="0.45"/>
+    <rect x="100" y="200" width="450" height="120" rx="6" fill="#f7f2ea" stroke="#bc9ba2" stroke-width="3"/>
+    <rect x="205" y="110" width="240" height="130" rx="120" fill="#f7f2ea" stroke="#bc9ba2" stroke-width="3"/>
+    <rect x="248" y="130" width="154" height="86" rx="77" fill="#fbf7f0" stroke="#d3b4b6" stroke-width="2.5"/>
+    <rect x="290" y="200" width="70" height="120" fill="#d8a4ad"/>
+    <rect x="180" y="220" width="78" height="62" fill="#fff8f4" stroke="#cfb3b0" stroke-width="2"/>
+    <rect x="392" y="220" width="78" height="62" fill="#fff8f4" stroke="#cfb3b0" stroke-width="2"/>
+    <rect x="250" y="105" width="150" height="110" rx="75" fill="none" stroke="#bc9ba2" stroke-width="3"/>
+    <path d="M205 110 C215 78, 238 58, 268 52" fill="none" stroke="#bc9ba2" stroke-width="3"/>
+    <path d="M445 110 C435 78, 412 58, 382 52" fill="none" stroke="#bc9ba2" stroke-width="3"/>
+    <g fill="#c85b7d">
+      <rect x="298" y="210" width="54" height="8"/>
+      <rect x="298" y="224" width="54" height="8"/>
+      <rect x="298" y="238" width="54" height="8"/>
+      <rect x="298" y="252" width="54" height="8"/>
+      <rect x="298" y="266" width="54" height="8"/>
+    </g>
+    <g fill="#dcb3bc" stroke="#b98994" stroke-width="2">
+      <rect x="70" y="170" width="70" height="150" rx="8"/>
+      <rect x="510" y="170" width="70" height="150" rx="8"/>
+    </g>
+    <g fill="#b9c490" stroke="#83905d" stroke-width="2.5">
+      <circle cx="76" cy="152" r="36"/>
+      <circle cx="557" cy="145" r="42"/>
+      <circle cx="140" cy="140" r="22"/>
+      <circle cx="505" cy="127" r="26"/>
+    </g>
+    <g stroke="#7e8b58" stroke-width="4" stroke-linecap="round">
+      <path d="M76 190 L76 260"/>
+      <path d="M557 187 L557 265"/>
+      <path d="M140 162 L140 218"/>
+      <path d="M505 153 L505 220"/>
+    </g>
+    <path d="M155 320 H497" stroke="#c7aaae" stroke-width="4"/>
+    <path d="M205 320 L190 360 H450 L435 320" fill="#d5c29b" opacity="0.65"/>
+  </g>
+  <g opacity="0.85">
+    <path d="M105 538 C135 510, 166 505, 195 527" fill="none" stroke="#ce889c" stroke-width="4"/>
+    <circle cx="102" cy="536" r="10" fill="#e8b6c2"/>
+    <circle cx="129" cy="520" r="12" fill="#e3aab8"/>
+    <circle cx="154" cy="514" r="11" fill="#f0c8d2"/>
+    <circle cx="182" cy="520" r="12" fill="#e3aab8"/>
+    <circle cx="203" cy="531" r="10" fill="#f0c8d2"/>
+  </g>
+</svg>

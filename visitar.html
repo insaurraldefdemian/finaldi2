@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Horarios, entradas, ubicación, servicios y accesibilidad para visitar el museo.">
+    <title>Planificá tu visita | Museo de Artes Plásticas</title>
+    <link rel="icon" href="Imagenes/logo.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header-utility">Museo de Artes Plásticas · Palermo, Buenos Aires</div>
+    <header class="site-header navbar navbar-expand-lg">
+        <div class="container-custom inner">
+            <a class="brand" href="index.html" aria-label="Museo de Artes Plásticas, ir al inicio">
+    <img src="Imagenes/logo.svg" alt="Logo Museo Sívori" class="brand-logo">
+    <span class="brand-sub">Museo de Artes Plásticas</span>
+</a>
+            <button class="mobile-toggle" id="menuToggle" type="button" aria-expanded="false"
+                aria-controls="mainNavigation" aria-label="Abrir menú">☰</button>
+            <nav class="nav-links" id="mainNavigation" aria-label="Navegación principal"><a
+                    href="index.html">Inicio</a><a href="museo.html">El
+                    museo</a><a href="exposiciones.html">Exposiciones</a><a href="actividades.html">Actividades</a><a
+                    href="coleccion.html">Colección</a><a href="amigos.html">Amigos</a><a
+                    href="accesibilidad.html">Accesibilidad</a><a class="nav-btn" href="visitar.html"
+                    aria-current="page">Planificá tu visita</a></nav>
+        </div>
+    </header>
+    <main id="contenido-principal" tabindex="-1">
+        <section class="page-hero"><img src="assets/botanica.svg" alt="" aria-hidden="true">
+            <div class="container-custom">
+                <div class="breadcrumbs"><a href="index.html">Inicio</a> / Visitar</div>
+                <div class="eyebrow" style="margin-top:40px">07 — VISITAR</div>
+                <h1 class="display">Tu próxima visita<br><em>comienza acá.</em></h1>
+                <p class="intro">Te invitamos a conocer el museo, sus exposiciones y su entorno natural. Encontrá
+                    todo lo que necesitás para planificar tu recorrido.</p>
+            </div>
+        </section>
+        <section class="section-pad about-section">
+            <div class="container-custom">
+                <div class="section-no">INFORMACIÓN PRÁCTICA</div>
+                <h2 class="section-title">Para venir a vernos.</h2>
+                <div class="quick-info">
+                    <article class="info-card">
+                        <div class="eyebrow">HORARIOS</div>
+                        <h3>Cuándo venir</h3>
+                        <p>Lunes y miércoles a viernes: 11 a 19 h.<br>Sábados, domingos y feriados: 11 a 20
+                            h.<br>Martes: cerrado.</p>
+                    </article>
+                    <article class="info-card">
+                        <div class="eyebrow">UBICACIÓN</div>
+                        <h3>Dónde estamos</h3>
+                        <p>Av. Infanta Isabel 555, Parque Tres de Febrero, Palermo, Buenos Aires.<br>Frente al Rosedal.
+                        </p>
+                    </article>
+                    <article class="info-card">
+                        <div class="eyebrow">ENTRADAS</div>
+                        <h3>Sin reserva</h3>
+                        <p>No es necesario reservar para la visita general. Las entradas se abonan al ingresar al museo.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section-pad">
+            <div class="container-custom split">
+                <div>
+                    <div class="section-no">TARIFAS</div>
+                    <h2 class="section-title">Una experiencia<br>para compartir.</h2>
+                    <p>Conocé los valores de las entradas y las opciones de acceso gratuito.</p>
+                    <table class="price-table">
+                        <tbody>
+                            <tr>
+                                <td>Público general</td>
+                                <td>$10.000</td>
+                            </tr>
+                            <tr>
+                                <td>Residentes argentinos y extranjeros con DNI</td>
+                                <td>$2.000</td>
+                            </tr>
+                            <tr>
+                                <td>Estudiantes de instituciones privadas</td>
+                                <td>$1.500</td>
+                            </tr>
+                            <tr>
+                                <td>Miércoles para residentes argentinos</td>
+                                <td>Gratis</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="tarifas-aside">
+                    <div class="mini-card" style="background:#e6d0d0">
+                        <div class="eyebrow">INGRESO GRATUITO</div>
+                        <h3>El arte es para todos.</h3>
+                        <p>Jubilados; estudiantes universitarios de gestión pública; personas con discapacidad y un
+                            acompañante; excombatientes de Malvinas; menores de 12 años; y grupos de estudiantes de colegios
+                            públicos.</p><a href="accesibilidad.html" class="text-link">Accesibilidad</a>
+                    </div>
+                    <div class="payment-methods" aria-label="Medios de pago disponibles">
+                        <span class="payment-methods-label">Medios de pago</span>
+                        <div class="payment-methods-list">
+                            <div class="payment-method-item">
+                                <span class="payment-method-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                        stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                                        <rect x="2.5" y="6" width="19" height="12" rx="2.2" />
+                                        <circle cx="12" cy="12" r="2.6" />
+                                        <path d="M6 10.5v3M18 10.5v3" />
+                                    </svg>
+                                </span>
+                                <span class="payment-method-name">Efectivo</span>
+                            </div>
+                            <div class="payment-method-item">
+                                <span class="payment-method-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 28 20" width="26" height="19" fill="none" stroke="currentColor"
+                                        stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                                        <ellipse cx="14" cy="10" rx="12.5" ry="8.5" />
+                                        <path d="M3.2 7.5l3.2-1.2 3.5 2.1c.9-.6 2.1-.7 3.1-.2l1.6.8" />
+                                        <path d="M24.8 7.5l-3.2-1.2-3.5 2.1-2.2 1.5c-.7.5-1.5.4-2.1-.1l-.6-.6" />
+                                        <path d="M4.5 11.4l4.1 2.2c.7.4 1.6.3 2.2-.2l.7-.6 1.2.9c.6.5 1.5.5 2.1 0l3.7-2.6 5-.1" />
+                                        <path d="M12.3 11.9l1.2 1M14.1 10.7l1.2 1" />
+                                    </svg>
+                                </span>
+                                <span class="payment-method-name">Mercado Pago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-pad" style="background:#bbc29e">
+            <div class="container-custom split">
+                <div>
+                    <div class="section-no">CÓMO LLEGAR</div>
+                    <h2 class="section-title">Estamos en<br>el corazón de<br><em>Palermo.</em></h2>
+                    <p class="intro">El museo está dentro del Parque Tres de Febrero, frente al Rosedal de Palermo, en
+                        Av. Infanta Isabel 555.</p>
+                        <p>MEDIOS DE TRANSPORTE PUBLICOS QUE TE TRAEN</p>
+                    <p>Colectivos: 10, 130, 160, 166 y 34.<br>Trenes: Mitre, San Martín y Belgrano Norte.<br>Subte:
+                        línea D, estación Palermo.</p><a
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Infanta+Isabel+555+Museo+Sivori+Buenos+Aires"
+                        target="_blank" rel="noopener" class="btn-pill btn-primary-soft">Abrir indicaciones</a>
+                </div>
+                <div class="sivori-map-wrap">
+                    <div id="sivoriMap" class="sivori-map" role="region"
+                        aria-label="Mapa interactivo del Museo de Artes Plásticas en Av. Infanta Isabel 555, Palermo, Buenos Aires">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-pad">
+            <div class="container-custom">
+                <div class="section-no">VISITAS GUIADAS Y SERVICIOS</div>
+                <h2 class="section-title">Descubrí el museo<br>acompañado.</h2>
+                <div class="mini-grid">
+                    <article class="mini-card">
+                        <h3>Visitas guiadas</h3>
+                        <p>Sábados, domingos y feriados a las 17:30 h para público general, sin reserva previa.</p>
+                    </article>
+                    <article class="mini-card">
+                        <h3>Grupos educativos</h3>
+                        <p>Para consultas y reservas de instituciones: <a
+                                href="mailto:educacionsivori@buenosaires.gob.ar"
+                                style="text-decoration:underline">educacion@buenosaires.gob.ar</a></p>
+                    </article>
+                    <article class="mini-card">
+                        <h3>Servicios</h3>
+                        <p>Jardín de esculturas, biblioteca, descanso, baños accesibles, rampas, Wi-Fi y plano háptico.
+                        </p>
+                    </article>
+                </div>
+                <div class="section-no" style="margin-top:75px">PREGUNTAS FRECUENTES</div>
+                <h2 class="section-title">Antes de tu visita.</h2>
+                <div class="faq">
+                    <details>
+                        <summary>¿Es necesario reservar para visitar el museo?</summary>
+                        <p>No. Las entradas se abonan directamente al ingresar al museo.</p>
+                    </details>
+                    <details>
+                        <summary>¿Hay días de entrada gratuita?</summary>
+                        <p>Los miércoles la entrada es gratuita para residentes argentinos. También existen otros grupos
+                            con ingreso gratuito.</p>
+                    </details>
+                    <details>
+                        <summary>¿El museo cuenta con estacionamiento?</summary>
+                        <p>No cuenta con estacionamiento propio. El acceso vehicular al Parque Tres de Febrero está
+                            restringido.</p>
+                    </details>
+                    <details>
+                        <summary>¿Se puede ingresar con mascotas?</summary>
+                        <p>Se permite el acceso de perros de asistencia unicamente</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+  <footer class="footer">
+        <div class="container-custom">
+            <div class="footer-grid">
+                <div><a class="brand" href="index.html" aria-label="Museo de Artes Plásticas, ir al inicio">
+    <img src="Imagenes/logo.svg" alt="Logo Museo Sívori" class="brand-logo">
+    <span class="brand-sub">Museo de Artes Plásticas</span>
+</a>
+                    <p>Un espacio dedicado a preservar, investigar y difundir el arte argentino</p>
+                </div>
+                <div>
+                    <h4>Explorá</h4><a href="index.html">Inicio</a><a href="museo.html">El museo</a><a href="exposiciones.html">Exposiciones</a><a
+                        href="actividades.html">Actividades</a><a href="coleccion.html">Colección</a><a
+                        href="amigos.html">Amigos</a><a href="accesibilidad.html">Accesibilidad</a>
+                </div>
+                <div>
+                    <h4>Visitanos</h4><a href="https://share.google/iSf3S1qDqrLIA5qLo" target="_blank"
+                        rel="noopener noreferrer">Av. Infanta Isabel 555 | Palermo, Buenos Aires</a><a
+                        href="mailto:info_museosivori@buenosaires.gob.ar">info_museo@buenosaires.gob.ar</a><a
+                        href="tel:+541147749452">(+54 011) 4774-9452</a><a href="visitar.html">Horarios y entradas</a>
+                    <div class="footer-social" aria-label="Redes sociales del Museo de Artes Plásticas">
+                        <a href="https://www.instagram.com/museo_sivori?cnvx=ZHEyZnQ4MW5sYWo5" target="_blank"
+                            rel="noopener noreferrer" aria-label="Instagram del museo (abre en una nueva pestaña)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@museo_sivori?_r=1&_t=ZS-9Bee560zcO6" target="_blank"
+                            rel="noopener noreferrer" aria-label="TikTok del museo (abre en una nueva pestaña)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.3Z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/share/1GxqLLkenq/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Facebook del museo (abre en una nueva pestaña)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
+                        </a>
+                        <a href="https://youtube.com/@museosivori?si=WwryUcOE_hPCyGIl" target="_blank"
+                            rel="noopener noreferrer" aria-label="YouTube del museo (abre en una nueva pestaña)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+                        </a>
+                        <a href="https://x.com/museo_sivori" target="_blank"
+                            rel="noopener noreferrer" aria-label="X (Twitter) del museo (abre en una nueva pestaña)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© Museo de Artes Plásticas, 2026</span><span>Arte argentino, en todas sus formas</span></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
